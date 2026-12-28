@@ -20,6 +20,17 @@ Test board for a 2.8" 240x320 ILI9341 SPI display (JC2432S028, with or without t
 
 GPIO 2, 8 and 9 are boot strapping pins and are left free. The backlight is always on.
 
+## 5 V input
+
+Power the board from the SuperMini's USB-C, or from one of these (+ is pin 1 on both):
+
+| Ref | Connector | LCSC |
+|---|---|---|
+| J2 | JST-PH 2-pin, 2.0 mm, side entry | C173752 |
+| J3 | Phoenix-style screw terminal, 2.54 mm | C5188442 |
+
+Use a regulated 4.8 to 5.2 V supply, not a single LiPo cell. Each input has its own SS14 diode (D1, D2), which blocks a reversed plug and back-feed from USB. Use J2 or J3, not both. Check the polarity of your JST cable first: they are not all wired the same way.
+
 ## Joystick levels on GPIO0 (calculated, mV)
 
 | Up | Left | Right | Down | Up+Left | Up+Right | Down+Left | Down+Right |
@@ -32,4 +43,4 @@ Accept a reading within 40 mV of a level. Use 1 % resistors.
 
 v1 has not been built or tested yet. The display outline (about 86 x 50 mm) is an estimate: measure your module before ordering. The KiCad electrical rules check (ERC) still has to be run.
 
-The potentiometer circuit, SuperMini pads and 3D models come from [learn_morse](https://github.com/abourdim/learn_morse).
+The potentiometer circuit, 5 V input parts, SuperMini pads and 3D models come from [learn_morse](https://github.com/abourdim/learn_morse).
