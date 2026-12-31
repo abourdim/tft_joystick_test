@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "tft_test")(type "KiCad")(uri "${KIPRJMOD}/lib/tft_test.pretty")(options "")(descr "C3 SuperMini and TFT socket"))
+)
