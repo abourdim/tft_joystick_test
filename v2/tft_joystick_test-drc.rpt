@@ -1,85 +1,140 @@
 ** Drc report for tft_joystick_test.kicad_pcb **
-** Created on 2026-12-31 20:30:21 **
+** Created on 2027-01-01T13:30:27+0100 **
+** Report includes: Errors, Warnings **
 
-** Found 26 DRC violations **
+** Found 44 DRC violations **
+[lib_footprint_mismatch]: Footprint 'SW_PUSH-12mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(34,7500 mm, 66,5000 mm): Footprint SW4
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(47,0000 mm, 82,5000 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(70,5000 mm, 56,0000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(34,3000 mm, 83,2000 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; warning
+    @(38,9000 mm, 83,7000 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(49,0000 mm, 48,8000 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'SW_PUSH-12mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(18,6500 mm, 56,5000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(43,5000 mm, 48,8000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(70,5000 mm, 61,5000 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(13,5000 mm, 29,8200 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(13,5000 mm, 13,0000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(26,0000 mm, 48,8000 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(34,3000 mm, 77,3000 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal' does not match copy in library 'Connector_JST'.
+    Local override; warning
+    @(10,3500 mm, 81,5000 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'SW_PUSH-12mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(2,5500 mm, 66,5000 mm): Footprint SW3
+[lib_footprint_mismatch]: Footprint 'SW_PUSH-12mm' does not match copy in library 'Button_Switch_THT'.
+    Local override; warning
+    @(18,6500 mm, 76,5000 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(70,5000 mm, 77,0000 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric_Pad1.20x1.40mm_HandSolder' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(15,7000 mm, 77,4000 mm): Footprint R7
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(70,5000 mm, 71,5000 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(13,5000 mm, 9,5000 mm): Footprint C1
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(34.8500 mm, 65.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(34,8500 mm, 65,5700 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(34.8500 mm, 70.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(34,8500 mm, 70,5700 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(34.8500 mm, 75.1500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(34,8500 mm, 75,1500 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(47.1500 mm, 62.8500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(47,1500 mm, 62,8500 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(47.1500 mm, 67.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(47,1500 mm, 67,4300 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(47.1500 mm, 72.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(47,1500 mm, 72,4300 mm): Segment of SW4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 55.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 55,5700 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 60.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 60,5700 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 65.1500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 65,1500 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 52.8500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(31,0500 mm, 52,8500 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 57.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(31,0500 mm, 57,4300 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 62.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(31,0500 mm, 62,4300 mm): Segment of SW1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(2.6500 mm, 65.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(2,6500 mm, 65,5700 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(2.6500 mm, 70.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(2,6500 mm, 70,5700 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(2.6500 mm, 75.1500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(2,6500 mm, 75,1500 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(14.9500 mm, 62.8500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(14,9500 mm, 62,8500 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(14.9500 mm, 67.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(14,9500 mm, 67,4300 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(14.9500 mm, 72.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(14,9500 mm, 72,4300 mm): Segment of SW3 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 75.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 75,5700 mm): Segment of SW2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 80.5700 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 80,5700 mm): Segment of SW2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(18.7500 mm, 85.1500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(18,7500 mm, 85,1500 mm): Segment of SW2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 72.8500 mm): Line on F.Silkscreen
+    Local override; warning
+    @(31,0500 mm, 72,8500 mm): Segment of SW2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 77.4300 mm): Line on F.Silkscreen
+    Local override; warning
+    @(31,0500 mm, 77,4300 mm): Segment of SW2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; Severity: warning
-    @(31.0500 mm, 82.4300 mm): Line on F.Silkscreen
-[lib_footprint_mismatch]: Footprint 'Potentiometer_Alps_RK09K_Single_Vertical' does not match copy in library 'Potentiometer_THT'.
-    Local override; Severity: warning
-    @(74.3500 mm, 71.3000 mm): Footprint RV1
-[lib_footprint_mismatch]: Footprint 'Potentiometer_Alps_RK09K_Single_Vertical' does not match copy in library 'Potentiometer_THT'.
-    Local override; Severity: warning
-    @(74.3500 mm, 55.7000 mm): Footprint RV2
+    Local override; warning
+    @(31,0500 mm, 82,4300 mm): Segment of SW2 on F.Silkscreen
 
 ** Found 0 unconnected pads **
 

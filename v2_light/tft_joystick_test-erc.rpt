@@ -1,0 +1,84 @@
+ERC report (2027-01-01T13:31:48+0100, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(45,72 mm, 33,02 mm): Symbol #PWR03 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(38,10 mm, 43,18 mm): Symbol #PWR02 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(53,34 mm, 33,02 mm): Symbol #PWR01 [+5V]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(35,56 mm, 102,87 mm): Symbol #PWR10 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(78,74 mm, 102,87 mm): Symbol #PWR14 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(27,94 mm, 133,35 mm): Symbol #PWR13 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(35,56 mm, 133,35 mm): Symbol #PWR12 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(48,26 mm, 133,35 mm): Symbol #PWR11 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(71,12 mm, 133,35 mm): Symbol #PWR17 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(78,74 mm, 133,35 mm): Symbol #PWR16 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(149,86 mm, 41,91 mm): Symbol #PWR08 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(149,86 mm, 49,53 mm): Symbol #PWR09 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(91,44 mm, 133,35 mm): Symbol #PWR15 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(129,54 mm, 99,06 mm): Symbol #PWR18 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(129,54 mm, 121,92 mm): Symbol #PWR19 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(40,64 mm, 177,80 mm): Symbol #PWR24 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(76,20 mm, 175,26 mm): Symbol #PWR26 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(40,64 mm, 190,50 mm): Symbol #PWR25 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(76,20 mm, 182,88 mm): Symbol #PWR28 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(160,02 mm, 130,81 mm): Symbol #PWR20 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(203,20 mm, 48,26 mm): Symbol #PWR07 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(208,28 mm, 33,02 mm): Symbol #PWR06 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(215,90 mm, 30,48 mm): Symbol #PWR05 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(190,50 mm, 130,81 mm): Symbol #PWR21 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(220,98 mm, 130,81 mm): Symbol #PWR22 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(251,46 mm, 130,81 mm): Symbol #PWR23 [GND]
+
+ ** ERC messages: 26  Errors 0  Warnings 26
